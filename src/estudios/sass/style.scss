@@ -1,0 +1,50 @@
+///Variables
+$primary-color: #006fa1;
+$secondary-color: #1e1192;
+$font-stack: "Roboto", sans-serif;
+$spacing: 16px;
+
+body {
+    font-family: $font-stack;
+    background: $primary-color;
+    margin: $spacing;
+}
+
+///Funciones
+@function opacity($color, $alpha) {
+    @return rgba($color, $alpha);
+}
+
+button {
+    background: opacity($primary-color, 0.8);
+}
+
+///Mixin
+@mixin flex-center($direction: row) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: $direction;
+}
+
+.container {
+    @include flex-center(columns);
+}
+
+/// Nesting
+nav {
+    background: $secondary-color;
+
+    ul {
+        list-style: none;
+
+        li {
+            display: inline-block;
+
+            a {
+                color: white;
+                text-decoration: none;
+            }
+        }
+    }
+}

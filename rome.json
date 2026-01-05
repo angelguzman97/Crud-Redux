@@ -1,0 +1,20 @@
+{
+  "root": true,
+  "files": ["src"],
+  "formatter": {
+    "enabled": true
+  },
+  "lint": {
+    "enabled": true,
+    "rules": {
+      "recommended": true,
+      "style": {
+        "noNonNullAssertion": "error",
+        "noSvgWithoutTitle": "warn"
+      },
+      "a11y": {
+        "noSvgWithoutTitle": "warn"
+      }
+    }
+  }
+}
